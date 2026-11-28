@@ -1,0 +1,21 @@
+.grid-container {
+  display: grid;
+  gap: 15px;
+  grid-template-columns: repeat(3, 1fr);
+  padding: 20px;
+}
+
+.box {
+  background-color: #3498db;
+  border-radius: 8px;
+  color: white;
+  font-family: sans-serif;
+  font-size: 20px;
+  padding: 30px;
+  text-align: center;
+}
+
+.box-1 {
+  background-color: #e74c3c;
+  grid-column: span 2;
+}

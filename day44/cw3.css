@@ -1,0 +1,16 @@
+.page-layout {
+  display: grid;
+  min-height: 100vh;
+  grid-template-columns: 200px 1fr;
+  grid-template-rows: 70px 1fr 50px;
+  grid-template-areas: 
+    "header header"
+    "sidebar main"
+    "footer footer";
+  gap: 10px;
+}
+
+.sum2  { grid-area: header;  background: #2c3e50; }
+.sum1  { grid-area: sidebar; background: #34495e; }
+.sum3  { grid-area: main;    background: #3498db; }
+.sum4  { grid-area: footer;  background: #2c3e50; }
