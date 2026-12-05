@@ -1,0 +1,9 @@
+.container {
+    display: flex;
+    justify-content: space-between;
+}
+
+.card {
+    padding: 15px;
+    border: 1px solid black;
+}

@@ -1,0 +1,23 @@
+.container {
+    border: 1px solid gray;
+    display: flex;
+    gap: 10px;
+    height: 250px;
+}
+
+.card {
+    border: 1px solid black;
+    padding: 15px;
+}
+
+.card1 {
+    align-self: flex-start;
+}
+
+.card3 {
+    align-self: center;
+}
+
+.card5 {
+    align-self: flex-end;
+}

@@ -1,0 +1,28 @@
+.container {
+    align-items: center;
+    display: flex;
+    gap: 15px;
+    height: 100vh;
+    justify-content: center;
+}
+
+.card {
+    color: white;
+    padding: 30px;
+}
+
+.card1 {
+    background-color: red;
+}
+
+.card2 {
+    background-color: blue;
+}
+
+.card3 {
+    background-color: green;
+}
+
+.card4 {
+    background-color: orange;
+}

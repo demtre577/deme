@@ -1,0 +1,17 @@
+.navbar {
+    align-items: center;
+    background-color: #eee;
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 30px;
+}
+
+.buttons {
+    display: flex;
+    gap: 10px;
+}
+
+button {
+    cursor: pointer;
+    padding: 8px 15px;
+}

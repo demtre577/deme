@@ -1,0 +1,26 @@
+.container {
+    align-items: center;
+    border: 1px solid black;
+    display: flex;
+    gap: 15px;
+    height: 300px;
+}
+
+.square {
+    background-color: blue;
+}
+
+.sq1 {
+    height: 50px;
+    width: 50px;
+}
+
+.sq2 {
+    height: 100px;
+    width: 100px;
+}
+
+.sq3 {
+    height: 150px;
+    width: 150px;
+}
