@@ -1,0 +1,15 @@
+section {
+  padding: 15px;
+  margin: 20px auto;
+  max-width: 500px;
+  border-radius: 10px;
+  border: 2px solid #ccc;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  font-family: sans-serif;
+}
+
+.s1 { position: static; background: #e3f2fd; }
+.s2 { position: relative; top: 15px; left: 40px; background: #fff3e0; }
+.s3 { position: relative; bottom: 10px; right: 40px; background: #fce4ec; }
+.s4 { background: #e8f5e9; }
+.s5 { background: #f3e5f5; }

@@ -1,0 +1,5 @@
+.card { position: relative; width: 180px; padding: 15px 15px 30px; border-radius: 10px; box-shadow: 0 3px 8px #0002; text-align: center; }
+.pic { position: relative; width: 70px; margin: auto; }
+img { border-radius: 50%; }
+.on { position: absolute; top: 0; right: 0; width: 12px; height: 12px; background: #2ecc71; border-radius: 50%; }
+.pro { position: absolute; bottom: 8px; left: 10px; background: gold; font-size:
